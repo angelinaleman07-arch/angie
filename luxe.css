@@ -1,0 +1,344 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Jost', sans-serif;
+  background: #f7f2ec;
+  color: #3a2e24;
+}
+
+.header {
+  background: #2c1f14;
+  padding: 34px 20px;
+  text-align: center;
+  border-bottom: 2px solid #c9a84c;
+}
+
+.logo-icon { font-size: 3rem; }
+
+.nombre-empresa {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.4rem;
+  font-weight: 600;
+  color: #c9a84c;
+  letter-spacing: 5px;
+  margin-top: 6px;
+}
+
+.slogan {
+  font-size: 0.78rem;
+  color: #8a7060;
+  margin-top: 5px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.page-layout {
+  display: flex;
+  min-height: calc(100vh - 180px);
+}
+
+.sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  background: #2c1f14;
+  border-right: 1px solid #c9a84c;
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sidebar-label {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.7rem;
+  color: #8a7060;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  padding: 0 24px 16px;
+  border-bottom: 1px solid rgba(201,168,76,0.2);
+  margin-bottom: 8px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #a89070;
+  text-decoration: none;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  letter-spacing: 2px;
+  padding: 12px 24px;
+  border-left: 3px solid transparent;
+  transition: all 0.25s;
+}
+
+.nav-item:hover {
+  color: #c9a84c;
+  border-left-color: #c9a84c;
+  background: rgba(201,168,76,0.06);
+}
+
+.nav-item.activo {
+  color: #c9a84c;
+  border-left-color: #c9a84c;
+  background: rgba(201,168,76,0.1);
+}
+
+.nav-item .nav-icon {
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+.main-content {
+  flex: 1;
+  padding: 0 0 54px;
+}
+
+.info-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  padding: 48px 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 4px;
+  border-top: 3px solid #c9a84c;
+  padding: 30px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 2px 16px rgba(44,31,20,0.07);
+}
+
+.card h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.2rem;
+  color: #2c1f14;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 0.87rem;
+  line-height: 1.9;
+  color: #6a5a4a;
+  font-weight: 300;
+}
+
+.titulo-seccion {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  color: #2c1f14;
+  text-align: center;
+  letter-spacing: 4px;
+  padding: 44px 20px 4px;
+}
+
+.subtitulo {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #c9a84c;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+.autos-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.auto-card {
+  background: #fff;
+  border: 1px solid #e8ddd0;
+  border-radius: 4px;
+  width: 100%;
+  max-width: 610px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(44,31,20,0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.auto-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px rgba(44,31,20,0.12);
+}
+
+.auto-card img {
+  width: 210px;
+  height: auto;
+  display: block;
+}
+
+.auto-info { padding: 20px; flex: 1; }
+
+.auto-info h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  color: #2c1f14;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.precio {
+  font-size: 1rem;
+  color: #c9a84c;
+  font-weight: 400;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+.specs {
+  list-style: none;
+  font-size: 0.8rem;
+  line-height: 2;
+  color: #7a6a5a;
+  font-weight: 300;
+}
+
+.specs li::before {
+  content: '◆ ';
+  color: #c9a84c;
+  font-size: 0.55rem;
+  vertical-align: middle;
+}
+
+.btn-contacto {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 10px 22px;
+  background: #2c1f14;
+  color: #c9a84c;
+  border: none;
+  border-radius: 2px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.25s;
+}
+
+.btn-contacto::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #c9a84c;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s;
+}
+
+.btn-contacto:hover {
+  background: #c9a84c;
+  color: #2c1f14;
+}
+
+.btn-contacto:hover::after {
+  transform: scaleX(1);
+}
+
+.form-section {
+  background: #2c1f14;
+  border-top: 1px solid #c9a84c;
+  padding: 52px 20px;
+}
+
+.form-section h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  color: #c9a84c;
+  letter-spacing: 4px;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 460px;
+  margin: 0 auto;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+  padding: 12px 16px;
+  background: #3a2a1c;
+  border: 1px solid #5a4030;
+  border-radius: 2px;
+  color: #e8ddd0;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.87rem;
+  font-weight: 300;
+}
+
+.formulario input::placeholder,
+.formulario textarea::placeholder { color: #7a6050; }
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+  outline: none;
+  border-color: #c9a84c;
+}
+
+.formulario select option { background: #3a2a1c; color: #e8ddd0; }
+
+.formulario button {
+  padding: 13px;
+  background: transparent;
+  color: #c9a84c;
+  border: 1px solid #c9a84c;
+  border-radius: 2px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.95rem;
+  letter-spacing: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.formulario button:hover { background: #c9a84c; color: #2c1f14; }
+
+.confirmacion {
+  text-align: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  min-height: 1.5em;
+  margin-top: 4px;
+}
+
+footer {
+  background: #1e1208;
+  border-top: 2px solid #c9a84c;
+  text-align: center;
+  padding: 22px;
+}
+
+footer p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 0.75rem;
+  color: #8a7060;
+  letter-spacing: 4px;
+}
+
+.icon-footer {
+  font-size: 1.5rem;
+  display: block;
+  margin-bottom: 6px;
+}
